@@ -1,5 +1,8 @@
 # Gmail Expense Tracker Chrome Extension (Manifest V3)
 
+> [!WARNING]
+> **Ongoing Experimental Code:** This project is a work in progress and is currently in an experimental state. It is not intended for production use and may contain bugs or incomplete features.
+
 A Chrome extension that scans your Gmail for receipts/invoices, categorizes spends, and notifies you if a single spend exceeds your set limit.
 
 ## Core Features
